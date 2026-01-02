@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emon Portfolio</title>
+    <link rel="shortcut icon" href="/Media/ic.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-danger">
+            <div class="container">
+                <img src="/Media/logo.png" alt="" height="60" width="60">
+                <a class="navbar-brand" href="#">Emon Portfolio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="homePage.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="aboutPage.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="portfolioPage.html">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="expriencePage.html">Exprence</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contactPage.html">Contact</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- carosul section  -->
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="3000">
+                <img src="/Media/img2.png" class="d-block w-100" alt="..." height="500">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="/Media/img1.png" class="d-block w-100" alt="..." height="500">
+            </div>
+            <div class="carousel-item">
+                <img src="/Media/img.png" class="d-block w-100" alt="..." height="500">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- about section  -->
+    <div class="container mt-5 mb-5 gap-5">
+        <div class="row">
+            <div class="col">
+                <h1>My About:</h1>
+                <p>A web developer builds and maintains websites and web applications, using
+                    languages like HTML, CSS, and JavaScript to create user-facing interfaces (front-end) and
+                    server-side logic (back-end) for functionality. They specialize in front-end (what users see),
+                    back-end (server, database), or full-stack (both), ensuring sites are visually appealing,
+                    user-friendly, and perform well, often involving design, coding, testing, and ongoing maintenance to
+                    meet digital needs.
+                    Key Roles & Specializations
+                    Front-End Developer: Focuses on the client-side (browser), creating the layout, design, and
+                    interactive elements users see and click.
+                    Back-End Developer: Builds the server-side logic, databases, and application functionality that
+                    powers the front-end.
+                    Full-Stack Developer: Works on both front-end and back-end components, handling the entire web
+                    application.
+                    Core Responsibilities</p>
+                <div class="text-center">
+                    <button class="btn bg-warning">Explore CV</button>
+                </div>
+
+            </div>
+            <div class="col">
+                <img src="/Media/about.png" alt="" height="400" width="500">
+            </div>
+        </div>
+    </div>
+
+    <!-- portfolioPage section  -->
+    <div class="container gap-5" style="justify-content: space-between;">
+        <h1 class="text-center"> My Portfolio </h1>
+        <div class="row">
+
+            <div class=" col card p-4 mb-4 shadow-sm">
+                <H3 class="text-center">Parsonal Information</H3>
+                <p><strong>Name:</strong> Emon Molla</p>
+                <p><strong>Father's Name:</strong> ...... Molla</p>
+                <P><strong>Mother's Name:</strong> ....Begum</P>
+                <P><strong>Address:</strong> Faridpur,Dhaka</P>
+
+
+            </div>
+
+
+            <div class=" col card p-4 mb-4 shadow-sm">
+                <h3 class="text-center">Profetional Information</h3>
+                <p><strong>Profetion:</strong>Web Devoloper</p>
+                <p><strong>Exprence:</strong>1Year</p>
+                <p><strong>Email:</strong>emon11@gmail.com</p>
+
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <!-- modal section  -->
+    <section class="container">
+
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            Modal
+        </button>
+
+
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="/Media/ic.png" alt="" height="100%" width="100%">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">Save changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- My Exprence section  -->
+    <div class="container">
+        <br>
+        <h1 class="text-center">My Exprence</h1>
+        <br>
+        <div class=" d-flex gap-5" style="justify-content: space-between;">
+            <div class="card" style="width: 18rem;">
+                <img src="/Media/HTML.PNG" class="card-img-top" alt="..." width="350" height="350">
+                <div class="card-body">
+                    <h1 class="card-title">Html</h1>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                        the
+                        card's content.</p>
+
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="/Media/css.png" class="card-img-top" alt="..." width="350" height="350">
+                <div class="card-body">
+                    <h1 class="card-title">Css</h1>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                        the
+                        card's content.</p>
+
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="/Media/js.png" class="card-img-top" alt="..." width="350" height="350">
+                <div class="card-body">
+                    <h1 class="card-title">Java Script</h1>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                        the
+                        card's content.</p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- contact & map  -->
+    <section class="container mb-5 mt-5">
+        <div class="row d-flex gap-5">
+            <div class="col shadow p-3 mb-5 bg-body rounded">
+                <form>
+                    <div class="mb-3">
+                        <div class="text-center">
+                            <h1>Contact With Me</h1>
+                        </div>
+
+                        <label for="exampleInputname" class="form-label">Your Name:</label>
+                        <input type="text" class="form-control" id="exampleInputname" aria-describedby="emailHelp">
+
+                    </div>
+                    <div class="mb-3">
+
+                        <label for="exampleInputEmail1" class="form-label">Email address:</label>
+                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+
+                    </div>
+                    <div class="mb-3">
+
+                        <label for="exampleInputnumber" class="form-label">Mobile Number:</label>
+                        <input type="number" class="form-control" id="exampleInputnumber">
+                    </div>
+                    <div class="mb-3">
+
+                        <label for="exampleInputtext" class="form-label"> Address:</label>
+                        <input type="text" class="form-control" id="exampleInputtext" aria-describedby="emailHelp">
+
+                    </div>
+
+                    <div class="text-center">
+                        <button type="Submit" class="btn btn-primary" id="submitBtn">Submit</button>
+                    </div>
+                </form>
+
+
+            </div>
+
+            <div class="col">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.446003570651!2d89.83277767533095!3d23.588332478781293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fe3abba1494611%3A0x9ea2256f3eb473d0!2sFaridpur%20Medical%20College!5e0!3m2!1sen!2sbd!4v1767200872527!5m2!1sen!2sbd"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- time & date -->
+    <footer class="bg-danger text-center">
+        <p>&COPY;EMON MOLLA 2026 FSDL L3</p>
+        <p id="Emon"></p>
+        <script src="/js/time.js"></script>
+    </footer>
+
+
+
+
+
+    <script src="/js/bootstrap.bundle.js"></script>
+    <script>
+        const btn = document.getElementById('submitBtn');
+
+
+        btn.addEventListener('click', function (event) {
+            event.preventDefault();
+            
+            alert('Success! Your form has been submitted.');
+        });
+    </script>
+</body>
+
+</html>
